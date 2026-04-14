@@ -1,4 +1,2 @@
-import { PrismaClient } from '@prisma/client';
-
-const prisma = new PrismaClient();
-export default prisma;
+// Replaced by src/lib/db.ts — flat-file storage, no database required.
+export {};
